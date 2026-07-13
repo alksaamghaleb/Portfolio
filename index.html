@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Alksaam Ghaleb — Digital Creator, Tech Explorer & Online Builder. Passionate about technology, AI, and building meaningful digital projects." />
+    <title>Alksaam Ghaleb | Digital Creator & Tech Explorer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+    <nav id="navbar" class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand logo-img-link" href="#hero">
+                <img src="images/logo.jpg" alt="Alksaam Ghaleb Logo" class="navbar-logo" />
+                <div class="navbar-brand-text">
+                    <span class="brand-name-top">ALKSAAM</span>
+                    <span class="brand-name-sub">&mdash; GHALEB &mdash;</span>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation" id="navTogglerBtn">
+                <span class="toggler-icon"><i class="bi bi-list"></i></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link" href="#hero" id="navHome">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about" id="navAbout">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills" id="navSkills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects" id="navProjects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact" id="navContact">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-hire" href="#contact" id="navHireBtn">Let's Connect</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════ HERO ═══════════════════ -->
+    <section id="hero" class="hero-section d-flex align-items-center">
+        <div class="particles" aria-hidden="true">
+            <span class="particle"></span><span class="particle"></span><span class="particle"></span>
+            <span class="particle"></span><span class="particle"></span><span class="particle"></span>
+            <span class="particle"></span><span class="particle"></span><span class="particle"></span>
+        </div>
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-6 hero-text">
+                    <div class="hero-roles-row mb-3">
+                        <span class="hero-role-pill"><i class="bi bi-brush-fill me-1"></i>Digital Creator</span>
+                        <span class="hero-role-pill"><i class="bi bi-cpu-fill me-1"></i>Tech Explorer</span>
+                        <span class="hero-role-pill"><i class="bi bi-globe2 me-1"></i>Online Builder</span>
+                    </div>
+                    <h1 class="hero-heading">
+                        Hi, I'm <span class="gradient-text">Alksaam</span>
+                    </h1>
+                    <div class="hero-typed-row">
+                        <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
+                    </div>
+                    <p class="hero-description">
+                        I'm passionate about technology, digital creativity, and building ideas on the internet.
+                        I enjoy exploring modern tools, creating content, and turning ideas into meaningful digital
+                        projects that connect with people around the world.
+                    </p>
+                    <div class="hero-cta d-flex flex-wrap gap-3 mt-4">
+                        <a href="#projects" class="btn btn-primary-glow" id="viewWorkBtn">
+                            <i class="bi bi-grid-3x3-gap-fill me-2"></i>View My Work
+                        </a>
+                        <a href="#contact" class="btn btn-outline-glow" id="getInTouchBtn">
+                            <i class="bi bi-send-fill me-2"></i>Get In Touch
+                        </a>
+                    </div>
+                    <div class="hero-socials mt-5 d-flex gap-3 flex-wrap">
+                        <a href="mailto:alksaamghaleb@gmail.com" class="social-icon" aria-label="Email"
+                            id="heroEmail"><i class="bi bi-envelope-fill"></i></a>
+                        <a href="#" class="social-icon" aria-label="TikTok" id="heroTiktok"><i
+                                class="bi bi-tiktok"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram" id="heroInstagram"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="YouTube" id="heroYoutube"><i
+                                class="bi bi-youtube"></i></a>
+                        <a href="#" class="social-icon" aria-label="Facebook" id="heroFacebook"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon" aria-label="LinkedIn" id="heroLinkedin"><i
+                                class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon" aria-label="X (Twitter)" id="heroX"><i
+                                class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-flex justify-content-center">
+                    <div class="hero-avatar-wrapper">
+                        <div class="avatar-glow-ring"></div>
+                        <img src="images/avatar.jpg" alt="Alksaam Ghaleb — Digital Creator" class="hero-avatar" />
+                        <div class="floating-badge badge-loc">
+                            <span class="badge-icon"><i class="bi bi-geo-alt-fill"></i></span>
+                            <span class="badge-lbl">Malaysia</span>
+                        </div>
+                        <div class="floating-badge badge-open">
+                            <span class="badge-icon open-dot"></span>
+                            <span class="badge-lbl">Open to Collab</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator" id="scrollDownBtn" aria-label="Scroll to About section">
+            <i class="bi bi-chevron-double-down"></i>
+        </a>
+    </section>
+
+    <!-- ═══════════════════ ABOUT ═══════════════════ -->
+    <section id="about" class="section-pad">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-tag">Who I Am</span>
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                <p class="section-subtitle">Creative thinker, problem solver, and lifelong learner.</p>
+            </div>
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-5">
+                    <div class="about-card">
+                        <div class="about-identity">
+                            <div class="about-avatar-ring">
+                                <img src="images/avatar.jpg" alt="Alksaam" class="about-mini-avatar" />
+                            </div>
+                            <div>
+                                <h3 class="about-name">Alksaam Ghaleb</h3>
+                                <p class="about-tagline gradient-text">Digital Creator &amp; Tech Explorer</p>
+                            </div>
+                        </div>
+                        <div class="about-pillars mt-4">
+                            <div class="pillar-item">
+                                <div class="pillar-icon"><i class="bi bi-lightbulb-fill"></i></div>
+                                <div>
+                                    <span class="pillar-title">Technology &amp; AI</span>
+                                    <span class="pillar-desc">Exploring cutting-edge tools &amp; AI technologies</span>
+                                </div>
+                            </div>
+                            <div class="pillar-item">
+                                <div class="pillar-icon"><i class="bi bi-brush-fill"></i></div>
+                                <div>
+                                    <span class="pillar-title">Digital Creativity</span>
+                                    <span class="pillar-desc">Crafting content that connects with people</span>
+                                </div>
+                            </div>
+                            <div class="pillar-item">
+                                <div class="pillar-icon"><i class="bi bi-translate"></i></div>
+                                <div>
+                                    <span class="pillar-title">Languages &amp; Culture</span>
+                                    <span class="pillar-desc">Arabic–English translation &amp; cross-cultural
+                                        connection</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="about-content ps-lg-4">
+                        <h3 class="about-heading">Passionate Builder, <span class="gradient-text">Global Thinker</span>
+                        </h3>
+                        <p class="about-text">
+                            My name is Alksaam. I have a strong passion for technology, digital creativity, and building
+                            innovative ideas online. I enjoy exploring new tools, experimenting with AI technologies,
+                            and
+                            developing projects that combine creativity with practical value.
+                        </p>
+                        <div class="about-info-grid mt-4">
+                            <div class="info-item">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <span><strong>Location:</strong> Malaysia</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="bi bi-envelope-fill"></i>
+                                <span><strong>Email:</strong> alksaamghaleb@gmail.com</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="bi bi-handshake-fill"></i>
+                                <span><strong>Availability:</strong> Open to collaborations</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="bi bi-translate"></i>
+                                <span><strong>Languages:</strong> Arabic &amp; English</span>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-primary-glow mt-4" id="downloadCvBtn">
+                            <i class="bi bi-download me-2"></i>Download CV
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ SKILLS ═══════════════════ -->
+    <section id="skills" class="section-pad skills-section">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-tag">What I Know</span>
+                <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+                <p class="section-subtitle">A diverse toolkit built through real-world experience and continuous
+                    learning.</p>
+            </div>
+
+            <div class="row gy-4">
+                <!-- Software & Tools -->
+                <div class="col-lg-6">
+                    <div class="skills-card">
+                        <h4 class="skills-card-title">
+                            <i class="bi bi-tools me-2 gradient-text"></i>Software &amp; Tools
+                        </h4>
+                        <div class="skill-list">
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-laptop-fill"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">Full Stack Development Intern</span>
+                                    <span class="skill-tag-sub">Frontend &amp; Backend Development</span>
+                                </div>
+                            </div>
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-file-earmark-word-fill"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">Microsoft Office Suite</span>
+                                    <span class="skill-tag-sub">Word, Excel, PowerPoint, Access</span>
+                                </div>
+                            </div>
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-easel2-fill"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">Presentation Tools</span>
+                                    <span class="skill-tag-sub">PowerPoint, Canva</span>
+                                </div>
+                            </div>
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-palette2"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">Basic Graphic Design</span>
+                                    <span class="skill-tag-sub">Visual content creation</span>
+                                </div>
+                            </div>
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-camera-video-fill"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">Photo &amp; Video Editing</span>
+                                    <span class="skill-tag-sub">Digital media production</span>
+                                </div>
+                            </div>
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-megaphone-fill"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">Marketing &amp; Digital Promotion</span>
+                                    <span class="skill-tag-sub">Online audience growth</span>
+                                </div>
+                            </div>
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-printer-fill"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">HP Printer &amp; Document Archiving</span>
+                                    <span class="skill-tag-sub">Office document management</span>
+                                </div>
+                            </div>
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-globe"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">Web Developer</span>
+                                    <span class="skill-tag-sub">HTML, CSS &amp; modern UI layouts</span>
+                                </div>
+                            </div>
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-cup-hot-fill"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">Java</span>
+                                    <span class="skill-tag-sub">Object-oriented programming</span>
+                                </div>
+                            </div>
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-diagram-3-fill"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">Networks</span>
+                                    <span class="skill-tag-sub">Advanced Networking &amp; connectivity</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical & Professional Skills -->
+                <div class="col-lg-6">
+                    <div class="skills-card">
+                        <h4 class="skills-card-title">
+                            <i class="bi bi-person-badge-fill me-2 gradient-text"></i>Technical &amp; Professional
+                        </h4>
+                        <div class="skill-list">
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-award-fill"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">ICDL Certified</span>
+                                    <span class="skill-tag-sub">International Computer Driving Licence</span>
+                                </div>
+                            </div>
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-chat-dots-fill"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">Communication Skills</span>
+                                    <span class="skill-tag-sub">Clear and effective interaction</span>
+                                </div>
+                            </div>
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-handshake-fill"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">Negotiation &amp; Persuasion</span>
+                                    <span class="skill-tag-sub">Building agreements and partnerships</span>
+                                </div>
+                            </div>
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-globe2"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">Cross-Cultural Collaboration</span>
+                                    <span class="skill-tag-sub">Work across ages, cultures &amp; backgrounds</span>
+                                </div>
+                            </div>
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-people-fill"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">Team Collaboration</span>
+                                    <span class="skill-tag-sub">Interpersonal communication &amp; teamwork</span>
+                                </div>
+                            </div>
+                            <div class="skill-tag-item">
+                                <div class="skill-tag-icon"><i class="bi bi-robot"></i></div>
+                                <div>
+                                    <span class="skill-tag-name">AI Tools &amp; Exploration</span>
+                                    <span class="skill-tag-sub">Experimenting with emerging AI technologies</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skill badges -->
+            <div class="tech-grid mt-5">
+                <div class="tech-pill"><i class="bi bi-microsoft me-1"></i>MS Office</div>
+                <div class="tech-pill"><i class="bi bi-vector-pen me-1"></i>Canva</div>
+                <div class="tech-pill"><i class="bi bi-camera-video-fill me-1"></i>Video Editing</div>
+                <div class="tech-pill"><i class="bi bi-tiktok me-1"></i>TikTok</div>
+                <div class="tech-pill"><i class="bi bi-instagram me-1"></i>Instagram</div>
+                <div class="tech-pill"><i class="bi bi-megaphone-fill me-1"></i>Digital Marketing</div>
+                <div class="tech-pill"><i class="bi bi-robot me-1"></i>AI Tools</div>
+                <div class="tech-pill"><i class="bi bi-translate me-1"></i>Arabic / English</div>
+                <div class="tech-pill"><i class="bi bi-award-fill me-1"></i>ICDL</div>
+                <div class="tech-pill"><i class="bi bi-palette2 me-1"></i>Graphic Design</div>
+                <div class="tech-pill"><i class="bi bi-globe me-1"></i>Web Developer</div>
+                <div class="tech-pill"><i class="bi bi-cup-hot-fill me-1"></i>Java</div>
+                <div class="tech-pill"><i class="bi bi-diagram-3-fill me-1"></i>Networks</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ PROJECTS ═══════════════════ -->
+    <section id="projects" class="section-pad">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-subtitle">Ideas turned into digital realities — from AI content to financial concepts.
+                </p>
+            </div>
+
+            <div class="row gy-4 justify-content-center" id="projectsGrid">
+
+                <!-- Project 1: AI Video Creator -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card" id="projectCard1">
+                        <div class="project-img-wrap">
+                            <img src="images/project1.png" alt="AI Video Creator Project" class="project-img"
+                                loading="lazy" />
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" aria-label="View project" id="proj1View"><i
+                                            class="bi bi-box-arrow-up-right"></i></a>
+                                    <a href="#contact" class="project-link" aria-label="Discuss project"
+                                        id="proj1Contact"><i class="bi bi-chat-dots-fill"></i></a>
+                                </div>
+                            </div>
+                            <div class="project-badge badge-ai">AI / Content</div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">AI Video Creator</h3>
+                            <p class="project-desc">
+                                Creating short AI-generated videos designed for social media platforms to attract
+                                audiences and share creative ideas.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">AI Tools</span>
+                                <span class="tag">TikTok</span>
+                                <span class="tag">Instagram</span>
+                                <span class="tag">Video Editing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: WealthCompass -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card" id="projectCard2">
+                        <div class="project-img-wrap">
+                            <img src="images/project2.png" alt="WealthCompass Project" class="project-img"
+                                loading="lazy" />
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" aria-label="View project" id="proj2View"><i
+                                            class="bi bi-box-arrow-up-right"></i></a>
+                                    <a href="#contact" class="project-link" aria-label="Discuss project"
+                                        id="proj2Contact"><i class="bi bi-chat-dots-fill"></i></a>
+                                </div>
+                            </div>
+                            <div class="project-badge badge-finance">Finance</div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">WealthCompass</h3>
+                            <p class="project-desc">
+                                A concept project focused on helping people understand financial growth, wealth
+                                management, and smart financial planning.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Finance</span>
+                                <span class="tag">Digital Tool</span>
+                                <span class="tag">Wealth Planning</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Content Growth Strategy -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card" id="projectCard3">
+                        <div class="project-img-wrap">
+                            <img src="images/project3.png" alt="Content Growth Strategy Project" class="project-img"
+                                loading="lazy" />
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" aria-label="View project" id="proj3View"><i
+                                            class="bi bi-box-arrow-up-right"></i></a>
+                                    <a href="#contact" class="project-link" aria-label="Discuss project"
+                                        id="proj3Contact"><i class="bi bi-chat-dots-fill"></i></a>
+                                </div>
+                            </div>
+                            <div class="project-badge badge-growth">Growth</div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Content Growth Strategy</h3>
+                            <p class="project-desc">
+                                Developing strategies and experiments to grow audiences on platforms like TikTok,
+                                Instagram, and other digital media channels.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Social Media</span>
+                                <span class="tag">Strategy</span>
+                                <span class="tag">TikTok</span>
+                                <span class="tag">Marketing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div><!-- /projectsGrid -->
+        </div>
+    </section>
+
+    <!-- ═══════════════════ CONTACT ═══════════════════ -->
+    <section id="contact" class="section-pad contact-section">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-tag">Let's Talk</span>
+                <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                <p class="section-subtitle">If you have an idea, collaboration, or project in mind, feel free to reach
+                    out. I would be happy to connect and discuss opportunities.</p>
+            </div>
+            <div class="row gy-5">
+
+                <!-- Contact Info -->
+                <div class="col-lg-4">
+                    <div class="contact-info-card">
+                        <h4 class="contact-info-title">Contact Information</h4>
+                        <div class="contact-info-items">
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="bi bi-envelope-at-fill"></i></div>
+                                <div>
+                                    <span class="cinfo-label">Email</span>
+                                    <a href="mailto:alksaamghaleb@gmail.com"
+                                        class="cinfo-val cinfo-link">alksaamghaleb@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="bi bi-telephone-fill"></i></div>
+                                <div>
+                                    <span class="cinfo-label">Phone</span>
+                                    <a href="tel:+601169780906" class="cinfo-val cinfo-link">+60 11-6978 0906</a>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                                <div>
+                                    <span class="cinfo-label">Location</span>
+                                    <span class="cinfo-val">Kuala Perlis, 02000<br />Perlis, Malaysia</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-socials mt-4">
+                            <a href="mailto:alksaamghaleb@gmail.com" class="social-icon" aria-label="Email"
+                                id="contactEmail"><i class="bi bi-envelope-fill"></i></a>
+                            <a href="#" class="social-icon" aria-label="TikTok" id="contactTiktok"><i
+                                    class="bi bi-tiktok"></i></a>
+                            <a href="#" class="social-icon" aria-label="Instagram" id="contactInstagram"><i
+                                    class="bi bi-instagram"></i></a>
+                            <a href="#" class="social-icon" aria-label="YouTube" id="contactYoutube"><i
+                                    class="bi bi-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="col-lg-8">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="contactName" class="form-label-custom">Full Name <span
+                                            class="required">*</span></label>
+                                    <div class="input-wrapper">
+                                        <i class="bi bi-person-fill input-icon"></i>
+                                        <input type="text" class="form-control-custom" id="contactName" name="name"
+                                            placeholder="Your name" autocomplete="name" />
+                                    </div>
+                                    <span class="field-error" id="nameError"></span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="contactEmailField" class="form-label-custom">Email Address <span
+                                            class="required">*</span></label>
+                                    <div class="input-wrapper">
+                                        <i class="bi bi-envelope-fill input-icon"></i>
+                                        <input type="email" class="form-control-custom" id="contactEmailField"
+                                            name="email" placeholder="your@email.com" autocomplete="email" />
+                                    </div>
+                                    <span class="field-error" id="emailError"></span>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <label for="contactSubject" class="form-label-custom">Subject <span
+                                            class="required">*</span></label>
+                                    <div class="input-wrapper">
+                                        <i class="bi bi-chat-square-text-fill input-icon"></i>
+                                        <input type="text" class="form-control-custom" id="contactSubject"
+                                            name="subject" placeholder="Collaboration / Project Inquiry / etc." />
+                                    </div>
+                                    <span class="field-error" id="subjectError"></span>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <label for="contactMessage" class="form-label-custom">Message <span
+                                            class="required">*</span></label>
+                                    <div class="input-wrapper textarea-wrapper">
+                                        <i class="bi bi-pencil-fill input-icon"></i>
+                                        <textarea class="form-control-custom" id="contactMessage" name="message"
+                                            rows="5"
+                                            placeholder="Tell me about your idea, project, or collaboration..."></textarea>
+                                    </div>
+                                    <span class="field-error" id="messageError"></span>
+                                    <span class="char-count" id="charCount">0 / 500</span>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary-glow w-100 submit-btn" id="submitFormBtn">
+                                    <span class="btn-text"><i class="bi bi-send-fill me-2"></i>Send Message</span>
+                                    <span class="btn-loading d-none"><span class="spinner"></span> Sending...</span>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="form-success" id="formSuccess" role="alert" aria-live="polite" style="display:none;">
+                        <i class="bi bi-check-circle-fill me-2"></i>
+                        <strong>Message sent!</strong> I'll get back to you as soon as possible.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ FOOTER ═══════════════════ -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <a class="footer-brand logo-img-link" href="#hero">
+                    <img src="images/logo.jpg" alt="Alksaam Ghaleb Logo" class="footer-logo" />
+                </a>
+                <p class="footer-copy">
+                    &copy; <span id="footerYear"></span> Alksaam Ghaleb &mdash; Digital Creator &amp; Tech Explorer
+                </p>
+                <p class="footer-credit">Designed by <strong>Eng. Alksaam Ghaleb</strong></p>
+                <div class="footer-nav">
+                    <a href="#hero">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
